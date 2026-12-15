@@ -1,0 +1,33 @@
+# ModicaAI
+
+> Assistente locale gratuito per Modica, Sicilia, e guide pratiche sulla città barocca UNESCO e il Val di Noto. Guide in italiano, inglese, tedesco, francese e spagnolo. Sito: https://www.modicaai.it/
+
+## Guide principali (italiano)
+- [Modica: guida completa](https://www.modicaai.it/modica.html): storia, Duomo di San Giorgio, centro barocco UNESCO, cioccolato IGP.
+- [Cosa vedere a Modica](https://www.modicaai.it/cosa-vedere.html): monumenti e luoghi da visitare.
+- [Cosa fare a Modica](https://www.modicaai.it/cosa-fare-a-modica.html): esperienze, tour e attività.
+- [Come arrivare a Modica](https://www.modicaai.it/come-arrivare.html): aerei, treni, bus e auto.
+- [Trasporti a Modica](https://www.modicaai.it/trasporti.html): bus urbani, collegamenti e aeroporto di Catania.
+- [Parcheggi a Modica](https://www.modicaai.it/parcheggi.html): dove parcheggiare in centro storico.
+- [Dove dormire a Modica](https://www.modicaai.it/dove-dormire-modica.html): quartieri, B&B e agriturismi.
+- [Dove mangiare a Modica](https://www.modicaai.it/dove-mangiare-modica.html): cucina iblea, scacce, 'mpanatigghi e cioccolato.
+- [Cioccolato di Modica IGP](https://www.modicaai.it/cioccolato.html): storia e lavorazione a freddo.
+- [Eventi a Modica](https://www.modicaai.it/eventi.html): appuntamenti aggiornati a Modica e dintorni.
+- [Modica in un giorno](https://www.modicaai.it/modica-in-un-giorno.html): itinerario di una giornata.
+- [Weekend a Modica](https://www.modicaai.it/weekend-modica.html): itinerario di due giorni.
+- [Modica o Ragusa](https://www.modicaai.it/modica-o-ragusa.html): confronto per scegliere la base.
+- [Val di Noto](https://www.modicaai.it/val-di-noto.html): Modica, Ragusa, Scicli, Noto e dintorni UNESCO.
+- [Guida pratica](https://www.modicaai.it/guida-pratica.html): informazioni utili per visitare Modica.
+- [FAQ](https://www.modicaai.it/faq.html): domande frequenti su Modica e ModicaAI.
+
+## Main guides (English)
+- [Modica, Sicily: complete guide](https://www.modicaai.it/modica-en.html)
+- [What to see in Modica](https://www.modicaai.it/cosa-vedere-en.html)
+- [Things to do in Modica](https://www.modicaai.it/cosa-fare-a-modica-en.html)
+- [How to get to Modica](https://www.modicaai.it/come-arrivare-en.html)
+- [Transport in Modica](https://www.modicaai.it/trasporti-en.html)
+- [Parking in Modica](https://www.modicaai.it/parcheggi-en.html)
+- [Where to stay in Modica](https://www.modicaai.it/dove-dormire-modica-en.html)
+- [Where to eat in Modica](https://www.modicaai.it/dove-mangiare-modica-en.html)
+- [Events in Modica](https://www.modicaai.it/eventi-en.html)
+- [Val di Noto](https://www.modicaai.it/val-di-noto-en.html)
