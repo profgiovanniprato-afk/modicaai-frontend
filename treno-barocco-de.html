@@ -46,7 +46,7 @@
 <meta content="896" property="og:image:height"/>
 <meta content="Treno del Barocco — locomotiva storica Fondazione FS sul viadotto verso Modica, Sicilia" property="og:image:alt"/>
 <meta content="de_DE" property="og:locale"/>
-<meta content="2026-05-16" property="og:updated_time"/>
+<meta content="2026-12-15" property="og:updated_time"/>
 <meta content="ModicaAI" property="og:site_name"/>
 <!-- Twitter Card -->
 <meta content="summary_large_image" name="twitter:card"/>
@@ -114,7 +114,7 @@
     ]
   }
 ,
-  {"@type":"Article","headline":"Barockzug 2026: Termine &amp;amp; Tickets | Modica","author":{"@type":"Organization","name":"ModicaAI"},"publisher":{"@type":"Organization","name":"ModicaAI","logo":{"@type":"ImageObject","url":"https://www.modicaai.it/icon-512.png"}},"datePublished":"2026-04-08","dateModified":"2026-05-18","mainEntityOfPage":"https://www.modicaai.it/treno-barocco-de.html","inLanguage":"de"}
+  {"@type":"Article","headline":"Barockzug 2026: Termine &amp;amp; Tickets | Modica","author":{"@type":"Organization","name":"ModicaAI"},"publisher":{"@type":"Organization","name":"ModicaAI","logo":{"@type":"ImageObject","url":"https://www.modicaai.it/icon-512.png"}},"datePublished":"2026-04-08","dateModified":"2026-12-15","mainEntityOfPage":"https://www.modicaai.it/treno-barocco-de.html","inLanguage":"de"}
 ]
 </script>
 <meta content="treno del barocco 2026, treno del barocco modica, barocco line 2026, treno storico sicilia 2026, fondazione fs treni storici sicilia, treno siracusa ragusa modica 2026, val di noto treno storico, treno barocco orari 2026, treno barocco biglietti, treno centoporte sicilia, treno storico noto modica, treno turistico sicilia, come arrivare modica treno" name="keywords"/>
@@ -589,74 +589,6 @@
   body.dark .form-group input, body.dark .form-group textarea { background: #151820; border-color: var(--border); color: var(--ink); }
   body.dark .form-group input:focus, body.dark .form-group textarea:focus { background: #1e2330; }
 
-  /* ── Pannello Admin Upload Farmacia ── */
-  .admin-overlay {
-    display: none; position: fixed; inset: 0; z-index: 4000;
-    background: rgba(0,0,0,0.75); backdrop-filter: blur(6px);
-    align-items: center; justify-content: center; padding: 16px;
-  }
-  .admin-overlay.open { display: flex; }
-  .admin-box {
-    background: var(--white); border-radius: 20px;
-    width: min(94vw, 420px);
-    box-shadow: 0 24px 60px rgba(0,0,0,0.5);
-    animation: fadeUp 0.22s ease; overflow: hidden;
-  }
-  .admin-header {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 16px 18px 12px;
-    background: #0a0c10;
-    border-bottom: 1px solid rgba(194,157,82,0.3);
-  }
-  .admin-title { font-size: 13px; font-weight: 700; color: var(--gold); display:flex; align-items:center; gap:7px; }
-  .admin-close {
-    width: 26px; height: 26px; border-radius: 6px;
-    border: 1px solid rgba(194,157,82,0.3); background: transparent;
-    cursor: pointer; display: flex; align-items: center; justify-content: center;
-    color: var(--gold); font-size: 14px; transition: all 0.15s;
-  }
-  .admin-close:hover { border-color: var(--terra); color: var(--terra); }
-  .admin-body { padding: 18px; }
-  .admin-status {
-    background: var(--bg); border-radius: 10px; padding: 10px 14px;
-    margin-bottom: 14px; font-size: 12px; color: var(--ink-mid);
-    border: 1px solid var(--border);
-  }
-  .admin-status strong { color: var(--sky); }
-  .upload-area {
-    border: 2px dashed var(--border); border-radius: 12px;
-    padding: 24px 16px; text-align: center;
-    cursor: pointer; transition: all 0.18s; margin-bottom: 12px;
-  }
-  .upload-area:hover, .upload-area.drag { border-color: var(--gold); background: rgba(184,134,11,0.04); }
-  .upload-area .upload-icon { font-size: 32px; margin-bottom: 8px; }
-  .upload-area p { font-size: 13px; color: var(--ink-mid); margin-bottom: 4px; }
-  .upload-area small { font-size: 11px; color: var(--ink-soft); }
-  .upload-area input[type=file] { display: none; }
-  .upload-filename {
-    font-size: 12px; font-weight: 600; color: var(--sky);
-    margin-bottom: 12px; display: none; text-align:center;
-  }
-  .admin-pwd { display: flex; gap: 8px; margin-bottom: 12px; }
-  .admin-pwd input {
-    flex: 1; padding: 8px 12px; border: 1.5px solid var(--border);
-    border-radius: 10px; font-family: 'Outfit', sans-serif;
-    font-size: 13px; color: var(--ink); background: var(--bg); outline: none;
-  }
-  .admin-pwd input:focus { border-color: var(--gold); }
-  .btn-admin-upload {
-    width: 100%; padding: 10px;
-    background: linear-gradient(135deg, #0a0c10, #1a2a3a);
-    border: 1px solid rgba(194,157,82,0.4); border-radius: 10px;
-    color: var(--gold); font-family: 'Outfit', sans-serif;
-    font-size: 13px; font-weight: 700; cursor: pointer;
-    transition: all 0.18s; letter-spacing: 0.5px;
-  }
-  .btn-admin-upload:hover { background: #1a1e28; border-color: var(--gold); }
-  .btn-admin-upload:disabled { opacity: 0.5; cursor: not-allowed; }
-  .admin-msg { font-size: 12px; margin-top: 10px; text-align: center; min-height: 18px; }
-  .admin-msg.ok  { color: #16a34a; }
-  .admin-msg.err { color: var(--terra); }
   @media(max-width:480px){ .form-row { grid-template-columns:1fr; } }
 
 
@@ -1313,7 +1245,6 @@ body.dark .treno-route-dot { background:var(--bg-card); }
 <a href="/meteo-modica-quando-andare.html">Meteo e quando andare</a>
 <a href="/modica-con-bambini.html">Modica con bambini</a>
 <a href="/trasporti.html" style="color:#D4A017;font-weight:600;">🚌 Trasporti</a>
-<a href="/chocomodica.html" style="color:#D4A017;font-weight:600;">🍫 ChocoModica 2026</a>
 <div class="snb-drop-sep"></div>
 <a href="/weekend-modica.html">Weekend a Modica</a>
 <a href="/modica-in-due-giorni.html">Modica in 2 giorni</a>
@@ -1953,18 +1884,56 @@ async function caricaCarburantiFuel() {
   }
 }
 
-async function caricaMeteoWidget() {
+// Meteo unificato: backend /meteo-widget, fallback diretto Open-Meteo dal
+// browser se il backend non risponde, va in timeout o restituisce temp '--'.
+async function _meteoDati() {
   try {
-    const res = await fetch(API_URL + '/meteo-widget');
-    if (!res.ok) return;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 8000);
+    const res = await fetch(API_URL + '/meteo-widget', { signal: controller.signal });
+    clearTimeout(timer);
+    if (res.ok) {
+      const d = await res.json();
+      if (d && d.temp !== undefined && d.temp !== null && String(d.temp) !== '--' && String(d.temp) !== '') {
+        return { temp: d.temp, desc: d.desc, icona: d.icona };
+      }
+    }
+  } catch (e) { /* fallback sotto */ }
+  try {
+    const res = await fetch('https://api.open-meteo.com/v1/forecast?latitude=36.8463&longitude=14.7642&current=temperature_2m,weather_code,is_day&timezone=Europe%2FRome');
+    if (!res.ok) return null;
     const d = await res.json();
-    const icon = document.getElementById('meteoIcon');
-    const temp = document.getElementById('meteoTemp');
-    const desc = document.getElementById('meteoDesc');
-    if (icon) icon.textContent = METEO_ICONS[d.icona] || '🌤️';
-    if (temp) temp.textContent = `${d.temp}°`;
-    if (desc) desc.textContent = d.desc;
-  } catch(e) { /* silenzioso */ }
+    if (!d.current || d.current.temperature_2m === undefined) return null;
+    const codici = {
+      0: ['01', 'Sereno'], 1: ['02', 'Poco nuvoloso'], 2: ['02', 'Parzialmente nuvoloso'],
+      3: ['04', 'Coperto'], 45: ['50', 'Nebbia'], 48: ['50', 'Nebbia'],
+      51: ['09', 'Pioviggine'], 53: ['09', 'Pioviggine'], 55: ['09', 'Pioviggine'],
+      56: ['09', 'Pioviggine'], 57: ['09', 'Pioviggine'],
+      61: ['10', 'Pioggia'], 63: ['10', 'Pioggia'], 65: ['10', 'Pioggia forte'],
+      66: ['10', 'Pioggia'], 67: ['10', 'Pioggia'],
+      71: ['13', 'Neve'], 73: ['13', 'Neve'], 75: ['13', 'Neve'], 77: ['13', 'Neve'],
+      80: ['09', 'Rovesci'], 81: ['09', 'Rovesci'], 82: ['09', 'Rovesci forti'],
+      85: ['13', 'Neve'], 86: ['13', 'Neve'],
+      95: ['11', 'Temporale'], 96: ['11', 'Temporale'], 99: ['11', 'Temporale']
+    };
+    const c = codici[d.current.weather_code] || ['02', 'Modica, Sicilia'];
+    return {
+      temp: Math.round(d.current.temperature_2m),
+      desc: c[1],
+      icona: c[0] + (d.current.is_day ? 'd' : 'n')
+    };
+  } catch (e) { return null; }
+}
+
+async function caricaMeteoWidget() {
+  const d = await _meteoDati();
+  if (!d) return;
+  const icon = document.getElementById('meteoIcon');
+  const temp = document.getElementById('meteoTemp');
+  const desc = document.getElementById('meteoDesc');
+  if (icon) icon.textContent = METEO_ICONS[d.icona] || '🌤️';
+  if (temp) temp.textContent = `${d.temp}°`;
+  if (desc && d.desc) desc.textContent = d.desc;
 }
 
 
@@ -2063,7 +2032,7 @@ function rmPrev(){_rmI=(_rmI-1+RM_STAZIONI.length)%RM_STAZIONI.length;_rmSave();
 <div class="hc-footer-top">
 <div class="hc-footer-brand">
 <div class="hc-footer-brand-name">Modica<span>AI</span></div>
-<p class="hc-footer-brand-desc">L'assistente AI gratuito per Modica, Sicilia. Meteo, farmacie, carburanti e notizie in tempo reale — senza registrazione, 24/7.</p>
+<p class="hc-footer-brand-desc">L'assistente AI gratuito per Modica, Sicilia. Meteo, carburanti e notizie in tempo reale — senza registrazione, 24/7.</p>
 <div class="hc-footer-socials">
 <a class="hc-footer-social" href="https://www.facebook.com/modicaai" rel="noopener" target="_blank" title="Facebook"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a>
 <a class="hc-footer-social" href="https://www.instagram.com/modicaai.it" rel="noopener" target="_blank" title="Instagram"><svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"></path></svg></a>
