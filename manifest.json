@@ -1,7 +1,7 @@
 {
   "name": "ModicaAI — Assistente di Modica",
   "short_name": "ModicaAI",
-  "description": "Assistente AI gratuito per Modica. Meteo, farmacie, benzina, notizie e traffico in tempo reale.",
+  "description": "Assistente AI gratuito per Modica. Meteo, benzina, notizie e traffico in tempo reale.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -10,7 +10,11 @@
   "theme_color": "#1A3A5C",
   "lang": "it",
   "dir": "ltr",
-  "categories": ["travel", "utilities", "lifestyle"],
+  "categories": [
+    "travel",
+    "utilities",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "/icon-72.png",
@@ -73,21 +77,24 @@
       "short_name": "Meteo",
       "description": "Controlla il meteo a Modica",
       "url": "/?q=meteo",
-      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "Farmacia di turno",
-      "short_name": "Farmacia",
-      "description": "Farmacia di turno adesso",
-      "url": "/?q=farmacia",
-      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
+      "icons": [
+        {
+          "src": "/icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     },
     {
       "name": "Prezzi benzina",
       "short_name": "Benzina",
       "description": "Prezzi carburante vicino a Modica",
       "url": "/?q=benzina",
-      "icons": [{ "src": "/icon-96.png", "sizes": "96x96" }]
+      "icons": [
+        {
+          "src": "/icon-96.png",
+          "sizes": "96x96"
+        }
+      ]
     }
   ],
   "screenshots": [
